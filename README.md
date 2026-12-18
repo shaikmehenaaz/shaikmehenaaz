@@ -4,16 +4,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shaikmehenaaz&label=Profile%20views&color=0e75b6&style=flat" alt="shaikmehenaaz" /> </p>
 
-- 🔭Results-driven Computer Science graduate proficient in cloud platforms (Azure, AWS, Google Cloud), Java,
-and Python. Skilled in deploying static web pages, leading workshops, and collaborating on innovative
-projects. Recognized for certifications in AWS, Google Cloud, and programming. Strong academic record and proven leadership in technical teams and community initiatives. Eager to contribute expertise in cloud 
-solutions, machine learning, and software development.
+- Hi, Im Mehenaaz. I ask questions, analyze data, solve problems, and ocassionally impress myself when SQL query works on the first try. Tech Stack: AIML, Python, Java, SQL, EDA, RAG, Web Tech, Cloud, Power BI
 
 - LinkedIn: https://www.linkedin.com/in/mehenaaz/
 
 - 📫 How to reach me **shaikmehenaaz@gmail.com**
 
-- 📄 Resume: ([https://drive.google.com/file/d/18ZuhmeToc8vm2Mo2MMav1pFCBkSSRdFz/view?usp=sharing](https://drive.google.com/file/d/1V2Fxe8E95dgVu9fSI7PBqpmjj5Db4023/view?usp=sharing))
+- 📄 Resume: ([Click Here]([https://drive.google.com/file/d/1V2Fxe8E95dgVu9fSI7PBqpmjj5Db4023/view?usp=sharing](https://drive.google.com/file/d/12NY287oASUAWUN8mJHQPcJqHhzwVW25Z/view?usp=sharing)))
 
 - ⚡ Fun fact **I got superpowers ;)**
 
