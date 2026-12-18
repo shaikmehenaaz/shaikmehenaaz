@@ -10,7 +10,7 @@
 
 - 📫 How to reach me **shaikmehenaaz@gmail.com**
 
-- 📄 Resume: ([Click Here]([https://drive.google.com/file/d/1V2Fxe8E95dgVu9fSI7PBqpmjj5Db4023/view?usp=sharing](https://drive.google.com/file/d/12NY287oASUAWUN8mJHQPcJqHhzwVW25Z/view?usp=sharing)))
+- 📄 Resume: ([https://drive.google.com/file/d/1V2Fxe8E95dgVu9fSI7PBqpmjj5Db4023/view?usp=sharing](https://drive.google.com/file/d/12NY287oASUAWUN8mJHQPcJqHhzwVW25Z/view?usp=sharing))
 
 - ⚡ Fun fact **I got superpowers ;)**
 
